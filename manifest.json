@@ -1,0 +1,21 @@
+{
+  "name": "QR Code Generator PRO",
+  "short_name": "QR Gen PRO",
+  "description": "Aplikasi untuk membuat QR Code dengan cepat dan mudah.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f7f7f7",
+  "theme_color": "#007bff",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
